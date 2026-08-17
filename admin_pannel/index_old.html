@@ -1,0 +1,297 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container-fluid mt-5">
+        <h2 class="text-center">Registration Form</h2>
+        <form action="insert_data.php" name="form" method="POST" onsubmit="return validate()">
+            <div class="form-group">
+                <div class="bg-info text-light text-center p-2 h4">Employee Post</div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="e_post" id="e_post" value="employee" checked>
+                    <label class="form-check-label" for="employee">Employee</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="e_post" id="intern" value="intern">
+                    <label class="form-check-label" for="intern">Intern</label>
+                </div>
+                <div class="form-check form-check-inline">
+                    <input class="form-check-input" type="radio" name="e_post" id="admin" value="admin" disabled>
+                    <label class="form-check-label" for="admin">Admin</label>
+                </div>
+            </div>
+            <div class="bg-info text-light text-center p-2 h4">Personal Details</div>
+            <div class="form-row">
+                <div class="form-group col-md-4">
+                    <label for="fname">First Name</label>
+                    <input type="text" class="form-control" id="fname" name="fname" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="mname">Middle Name</label>
+                    <input type="text" class="form-control" id="mname" name="mname" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="lname">Last Name</label>
+                    <input type="text" class="form-control" id="lname" name="lname" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-4">
+                    <label for="email">Email</label>
+                    <input type="email" class="form-control" id="email" name="email" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="dob">Date of Birth</label>
+                    <input type="date" class="form-control" id="dob" name="dob" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="place_of_birth">Place of Birth</label>
+                    <input type="text" class="form-control" id="place_of_birth" name="place_of_birth" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+
+                <div class="form-group col-md-4">
+                    <label for="gender">Gender</label>
+                    <select id="gender" class="form-control" name="gender" required>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="mobile_no">Mobile Number</label>
+                    <input type="tel" class="form-control" id="mobile_no" name="mobile_no" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="parent_mobile_no">Parents Mobile Number</label>
+                    <input type="tel" class="form-control" id="parent_mobile_no" name="parent_mobile_no" required>
+                </div>
+                <div class="form-group col-md-6">
+                    <label>Blood Group</label>
+                    <div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="A+" value="A+" required>
+                            <label class="form-check-label" for="A+">A+</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="A-" value="A-">
+                            <label class="form-check-label" for="A-">A-</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="B+" value="B+">
+                            <label class="form-check-label" for="B+">B+</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="B-" value="B-">
+                            <label class="form-check-label" for="B-">B-</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="O+" value="O+">
+                            <label class="form-check-label" for="O+">O+</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="O-" value="O-">
+                            <label class="form-check-label" for="O-">O-</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="AB+" value="AB+">
+                            <label class="form-check-label" for="AB+">AB+</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="radio" name="blood_group" id="AB-" value="AB-">
+                            <label class="form-check-label" for="AB-">AB-</label>
+                        </div>
+                    </div>
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="language_known">Languages Known</label>
+                    <div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" name="language_known[]" id="gujarati" value="gujarati">
+                            <label class="form-check-label" for="gujarati">Gujarati</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" name="language_known[]" id="hindi" value="hindi">
+                            <label class="form-check-label" for="hindi">Hindi</label>
+                        </div>
+                        <div class="form-check form-check-inline">
+                            <input class="form-check-input" type="checkbox" name="language_known[]" id="english" value="english">
+                            <label class="form-check-label" for="english">English</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="bg-info text-light text-center p-2 h4">skills</div>
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="specialization">specialization</label>
+                    <input type="text" class="form-control" id="specialization" name="specialization" required>
+                    <span>mulyiple-specialization can possible or NULL value can be possible</span>
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="working_subject">woking subject for this company</label>
+                    <input type="text" class="form-control" id="working_subject" name="working_subject" required>
+                </div>
+            </div>
+
+            <div class="bg-info text-light text-center p-2 h4">Address Details</div>
+
+            <div class="form-group">
+                <label for="current_address">Present Address</label>
+                <textarea class="form-control" id="current_address" name="current_address" rows="3" required></textarea>
+            </div>
+
+
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="current_pincode">Present Pincode</label>
+                    <input type="text" class="form-control" id="current_pincode" name="current_pincode" required>
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="current_city">City</label>
+                    <input type="text" class="form-control" id="current_city" name="current_city" required>
+                </div>
+
+            </div>
+            <hr>
+
+            <div class="form-group">
+                <label for="permanent_address">Permanent Address</label>
+                <textarea class="form-control" id="permanent_address" name="permanent_address" rows="3" required></textarea>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="permanent_pincode">Permanent Pincode</label>
+                    <input type="text" class="form-control" id="permanent_pincode" name="permanent_pincode" required>
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="permanent_city">City</label>
+                    <input type="text" class="form-control" id="permanent_city" name="permanent_city" required>
+                </div>
+            </div>
+
+            <div class="bg-info text-light text-center p-2 h4">Family Details</div>
+            <div class="form-group">
+                <label>Marital Status</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="married" id="married_yes" value="yes" required>
+                    <label class="form-check-label" for="married_yes">Married</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="married" id="married_no" value="no">
+                    <label class="form-check-label" for="married_no">Not Married</label>
+                </div>
+            </div>
+            <div class="form-row">
+                <div class="form-group col-md-4">
+                    <label for="parent_name">Relation Name</label>
+                    <input type="text" class="form-control" id="parent_name" name="parent_name" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="parent_relationship">Relationship</label>
+                    <input type="text" class="form-control" id="parent_relationship" name="parent_relationship" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="parent_dob">Relation Date of Birth</label>
+                    <input type="date" class="form-control" id="parent_dob" name="parent_dob" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="parent_occupation">Relation Occupation</label>
+                    <input type="text" class="form-control" id="parent_occupation" name="parent_occupation" required>
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="parent_department">Relation Department</label>
+                    <input type="text" class="form-control" id="parent_department" name="parent_department" required>
+                </div>
+            </div>
+            <div class="bg-info text-light text-center p-2 h4">Passport Details</div>
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="passport_no">Passport Number</label>
+                    <input type="text" class="form-control" id="passport_no" name="passport_no">
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="place_of_issue">Place of Issue</label>
+                    <input type="text" class="form-control" id="place_of_issue" name="place_of_issue">
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-6">
+                    <label for="date_of_issue">Date of Issue</label>
+                    <input type="date" class="form-control" id="date_of_issue" name="date_of_issue">
+                </div>
+                <div class="form-group col-md-6">
+                    <label for="valid_till">Valid Till</label>
+                    <input type="date" class="form-control" id="valid_till" name="valid_till">
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="special_endorsement">Special Endorsements</label>
+                <textarea class="form-control" id="special_endorsement" name="special_endorsement" rows="3"></textarea>
+            </div>
+
+            <div class="bg-info text-light text-center p-2 h4">Documents</div>
+
+            <div class="form-row">
+                <div class="form-group col-md-4">
+                    <label for="img">Upload Your Image</label>
+                    <input type="file" class="form-control-file" id="img" name="img" accept="image/*" capture="camera" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="aadhar_card">Upload Aadhaar Card</label>
+                    <input type="file" class="form-control-file" id="aadhar_card" name="aadhar_card" accept=".pdf,.jpg,.jpeg,.png" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="pan_card">Upload Paan Card</label>
+                    <input type="file" class="form-control-file" id="pan_card" name="pan_card" accept=".pdf,.jpg,.jpeg,.png" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group col-md-4">
+                    <label for="aadhar_no">Aadhaar Number</label>
+                    <input type="text" class="form-control" id="aadhar_no" name="aadhar_no" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="pan_no">Pan Number</label>
+                    <input type="text" class="form-control" id="pan_no" name="pan_no" required>
+                </div>
+                <div class="form-group col-md-4">
+                    <label for="collage_permission">permission latter from collage</label>
+                    <input type="file" class="form-control-file" id="collage_permission" name="collage_permission">
+                </div>
+            </div>
+
+
+            <!-- Other fields omitted for brevity -->
+            <div class="form-actions text-center">
+                <button type="submit" class="btn btn-primary">Register</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Bootstrap JS (optional) -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+</body>
+
+</html>

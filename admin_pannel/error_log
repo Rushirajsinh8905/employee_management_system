@@ -1,0 +1,43 @@
+[29-Jun-2024 06:04:56 UTC] Posted OTP: 431356
+[29-Jun-2024 06:04:56 UTC] OTP match found
+[29-Jun-2024 06:05:09 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php:8
+Stack trace:
+#0 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php(8): mysqli_connect()
+#1 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/dashboard.php(3): include('/home/ifstaging...')
+#2 {main}
+  thrown in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 8
+[29-Jun-2024 06:05:15 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php:8
+Stack trace:
+#0 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php(8): mysqli_connect()
+#1 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/dashboard.php(3): include('/home/ifstaging...')
+#2 {main}
+  thrown in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 8
+[29-Jun-2024 06:05:16 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php:8
+Stack trace:
+#0 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php(8): mysqli_connect()
+#1 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/details_admin.php(4): include('/home/ifstaging...')
+#2 {main}
+  thrown in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 8
+[29-Jun-2024 06:05:17 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php:8
+Stack trace:
+#0 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php(8): mysqli_connect()
+#1 /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/details_employee.php(4): include('/home/ifstaging...')
+#2 {main}
+  thrown in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 8
+[29-Jun-2024 06:15:20 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[29-Jun-2024 06:15:20 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/sitebar.php:10) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/details_employee.php on line 12
+[29-Jun-2024 06:54:49 UTC] PHP Warning:  Undefined array key "work_experience" in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/insert_data.php on line 20
+[29-Jun-2024 06:54:49 UTC] PHP Warning:  Undefined array key "date_of_joining" in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/insert_data.php on line 61
+[11-Jul-2024 06:23:29 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[11-Jul-2024 06:23:29 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/sitebar.php:10) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/details_admin.php on line 12
+[10-Sep-2024 09:23:01 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[10-Sep-2024 09:23:31 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[10-Sep-2024 09:24:18 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[10-Sep-2024 09:25:38 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[13-Sep-2024 03:51:45 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[28-Sep-2024 09:51:48 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[28-Sep-2024 12:06:09 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[28-Sep-2024 12:06:09 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/sitebar.php:10) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/details_intern.php on line 18
+[05-Oct-2024 07:04:32 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111
+[05-Oct-2024 07:04:32 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/sitebar.php:10) in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/details_intern.php on line 18
+[23-Dec-2024 07:06:27 UTC] PHP Warning:  Undefined variable $document_img in /home/ifstaging/public_html/employees.invisiblefiction.com/loginsystem/admin_pannel/includes/admin_navbar.php on line 111

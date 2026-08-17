@@ -1,0 +1,16 @@
+.hidden {
+    display: none;
+}
+
+.starlabel label::after {
+    content: " *";
+    color: red;
+    size: 3px;
+}
+
+.starlabel::after {
+    content: " *";
+    color: red;
+}
+
+
